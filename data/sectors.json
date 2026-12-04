@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
-  "generated_at": "2026-12-03T21:43:07Z",
+  "as_of": "2026-12-04",
+  "generated_at": "2026-12-04T11:12:03Z",
   "horizons": [
     "1w",
     "1m",
@@ -11,30 +11,30 @@
     {
       "geography": "US",
       "n": 503,
-      "ret_1w": 0.025349,
-      "ret_1m": 0.002421,
-      "ret_3m": -0.001082
+      "ret_1w": 0.011367,
+      "ret_1m": -0.013793,
+      "ret_3m": 0.00343
     },
     {
       "geography": "France",
       "n": 40,
-      "ret_1w": 0.026548,
-      "ret_1m": 0.036598,
-      "ret_3m": 0.007539
+      "ret_1w": 0.020914,
+      "ret_1m": 0.015684,
+      "ret_3m": 0.011435
     },
     {
       "geography": "Germany",
       "n": 39,
-      "ret_1w": 0.012227,
-      "ret_1m": 0.007547,
-      "ret_3m": 0.01695
+      "ret_1w": 0.007683,
+      "ret_1m": -0.018146,
+      "ret_3m": 0.016915
     },
     {
       "geography": "ALL",
       "n": 582,
-      "ret_1w": 0.024552,
-      "ret_1m": 0.005114,
-      "ret_3m": 0.000722
+      "ret_1w": 0.011776,
+      "ret_1m": -0.012059,
+      "ret_3m": 0.004886
     }
   ],
   "cells": [
@@ -48,9 +48,9 @@
         "neutral": 22,
         "insufficient": 0
       },
-      "rel_1w": 0.001816,
-      "rel_1m": 0.058499,
-      "rel_3m": -0.053018
+      "rel_1w": -0.002616,
+      "rel_1m": 0.033487,
+      "rel_3m": -0.044218
     },
     {
       "sector": "Communication Services",
@@ -62,9 +62,9 @@
         "neutral": 2,
         "insufficient": 0
       },
-      "rel_1w": -0.025826,
-      "rel_1m": -0.005391,
-      "rel_3m": -0.022622
+      "rel_1w": -0.011446,
+      "rel_1m": -0.005953,
+      "rel_3m": -0.00088
     },
     {
       "sector": "Communication Services",
@@ -76,9 +76,9 @@
         "neutral": 1,
         "insufficient": 0
       },
-      "rel_1w": -0.014437,
-      "rel_1m": 0.041233,
-      "rel_3m": -0.074689
+      "rel_1w": 0.001102,
+      "rel_1m": 0.048041,
+      "rel_3m": -0.046492
     },
     {
       "sector": "Communication Services",
@@ -90,9 +90,9 @@
         "neutral": 25,
         "insufficient": 0
       },
-      "rel_1w": -0.000678,
-      "rel_1m": 0.052943,
-      "rel_3m": -0.051846
+      "rel_1w": -0.002966,
+      "rel_1m": 0.031364,
+      "rel_3m": -0.041118
     },
     {
       "sector": "Consumer Discretionary",
@@ -104,9 +104,9 @@
         "neutral": 45,
         "insufficient": 0
       },
-      "rel_1w": -0.033682,
-      "rel_1m": 0.006086,
-      "rel_3m": 0.016856
+      "rel_1w": -0.027669,
+      "rel_1m": -0.029703,
+      "rel_3m": 0.018232
     },
     {
       "sector": "Consumer Discretionary",
@@ -118,37 +118,37 @@
         "neutral": 6,
         "insufficient": 0
       },
-      "rel_1w": -0.048335,
-      "rel_1m": -0.072346,
-      "rel_3m": -0.137159
+      "rel_1w": -0.052429,
+      "rel_1m": -0.094298,
+      "rel_3m": -0.149935
     },
     {
       "sector": "Consumer Discretionary",
       "geography": "Germany",
       "n": 9,
       "breadth": {
-        "bullish": 0,
+        "bullish": 1,
         "bearish": 0,
-        "neutral": 9,
+        "neutral": 8,
         "insufficient": 0
       },
-      "rel_1w": -0.013885,
-      "rel_1m": 0.006779,
-      "rel_3m": -0.023447
+      "rel_1w": -0.021243,
+      "rel_1m": -0.01403,
+      "rel_3m": -0.039952
     },
     {
       "sector": "Consumer Discretionary",
       "geography": "ALL",
       "n": 62,
       "breadth": {
-        "bullish": 2,
+        "bullish": 3,
         "bearish": 0,
-        "neutral": 60,
+        "neutral": 59,
         "insufficient": 0
       },
-      "rel_1w": -0.033218,
-      "rel_1m": -4.5e-05,
-      "rel_3m": -0.002251
+      "rel_1w": -0.029152,
+      "rel_1m": -0.033192,
+      "rel_3m": -0.005212
     },
     {
       "sector": "Consumer Staples",
@@ -160,9 +160,9 @@
         "neutral": 30,
         "insufficient": 1
       },
-      "rel_1w": -0.032689,
-      "rel_1m": 0.032439,
-      "rel_3m": 0.05038
+      "rel_1w": -0.020931,
+      "rel_1m": 0.008964,
+      "rel_3m": 0.053136
     },
     {
       "sector": "Consumer Staples",
@@ -174,9 +174,9 @@
         "neutral": 4,
         "insufficient": 0
       },
-      "rel_1w": -0.027926,
-      "rel_1m": 0.013751,
-      "rel_3m": 0.053197
+      "rel_1w": -0.002033,
+      "rel_1m": 0.020427,
+      "rel_3m": 0.06258
     },
     {
       "sector": "Consumer Staples",
@@ -188,9 +188,9 @@
         "neutral": 2,
         "insufficient": 0
       },
-      "rel_1w": -0.017995,
-      "rel_1m": 0.036509,
-      "rel_3m": 0.109426
+      "rel_1w": 0.004711,
+      "rel_1m": 0.051156,
+      "rel_3m": 0.118248
     },
     {
       "sector": "Consumer Staples",
@@ -202,9 +202,9 @@
         "neutral": 36,
         "insufficient": 1
       },
-      "rel_1w": -0.0312,
-      "rel_1m": 0.031806,
-      "rel_3m": 0.053836
+      "rel_1w": -0.017297,
+      "rel_1m": 0.013369,
+      "rel_3m": 0.057653
     },
     {
       "sector": "Energy",
@@ -216,9 +216,9 @@
         "neutral": 20,
         "insufficient": 0
       },
-      "rel_1w": 0.010241,
-      "rel_1m": -0.05867,
-      "rel_3m": -0.059267
+      "rel_1w": 0.010979,
+      "rel_1m": 0.009613,
+      "rel_3m": -0.05584
     },
     {
       "sector": "Energy",
@@ -230,9 +230,9 @@
         "neutral": 1,
         "insufficient": 0
       },
-      "rel_1w": 0.006122,
-      "rel_1m": -0.05824,
-      "rel_3m": 0.041722
+      "rel_1w": 0.012564,
+      "rel_1m": -0.020343,
+      "rel_3m": 0.067889
     },
     {
       "sector": "Energy",
@@ -258,9 +258,9 @@
         "neutral": 21,
         "insufficient": 0
       },
-      "rel_1w": 0.010906,
-      "rel_1m": -0.059789,
-      "rel_3m": -0.056088
+      "rel_1w": 0.011076,
+      "rel_1m": 0.007857,
+      "rel_3m": -0.051309
     },
     {
       "sector": "Financials",
@@ -272,9 +272,9 @@
         "neutral": 68,
         "insufficient": 0
       },
-      "rel_1w": -0.03066,
-      "rel_1m": -0.015314,
-      "rel_3m": -0.037715
+      "rel_1w": -0.028205,
+      "rel_1m": -0.0282,
+      "rel_3m": -0.033869
     },
     {
       "sector": "Financials",
@@ -286,37 +286,37 @@
         "neutral": 5,
         "insufficient": 0
       },
-      "rel_1w": 0.004686,
-      "rel_1m": 0.027558,
-      "rel_3m": -0.046016
+      "rel_1w": 0.002229,
+      "rel_1m": 0.015554,
+      "rel_3m": -0.046889
     },
     {
       "sector": "Financials",
       "geography": "Germany",
       "n": 6,
       "breadth": {
-        "bullish": 3,
+        "bullish": 2,
         "bearish": 0,
-        "neutral": 3,
+        "neutral": 4,
         "insufficient": 0
       },
-      "rel_1w": -0.024534,
-      "rel_1m": -0.026156,
-      "rel_3m": -0.027667
+      "rel_1w": -0.022845,
+      "rel_1m": -0.036274,
+      "rel_3m": -0.025196
     },
     {
       "sector": "Financials",
       "geography": "ALL",
       "n": 87,
       "breadth": {
-        "bullish": 11,
+        "bullish": 10,
         "bearish": 0,
-        "neutral": 76,
+        "neutral": 77,
         "insufficient": 0
       },
-      "rel_1w": -0.028245,
-      "rel_1m": -0.013973,
-      "rel_3m": -0.037564
+      "rel_1w": -0.026201,
+      "rel_1m": -0.026583,
+      "rel_3m": -0.034085
     },
     {
       "sector": "Health Care",
@@ -328,23 +328,23 @@
         "neutral": 54,
         "insufficient": 0
       },
-      "rel_1w": -0.032001,
-      "rel_1m": -0.001468,
-      "rel_3m": 0.06027
+      "rel_1w": -0.020951,
+      "rel_1m": -0.021437,
+      "rel_3m": 0.065697
     },
     {
       "sector": "Health Care",
       "geography": "France",
       "n": 3,
       "breadth": {
-        "bullish": 1,
+        "bullish": 0,
         "bearish": 0,
-        "neutral": 2,
+        "neutral": 3,
         "insufficient": 0
       },
-      "rel_1w": -0.014499,
-      "rel_1m": 0.024564,
-      "rel_3m": 0.205875
+      "rel_1w": 0.00046,
+      "rel_1m": 0.024859,
+      "rel_3m": 0.22088
     },
     {
       "sector": "Health Care",
@@ -356,23 +356,23 @@
         "neutral": 6,
         "insufficient": 0
       },
-      "rel_1w": -0.00366,
-      "rel_1m": 0.016935,
-      "rel_3m": 0.10455
+      "rel_1w": 0.006697,
+      "rel_1m": 0.018018,
+      "rel_3m": 0.116775
     },
     {
       "sector": "Health Care",
       "geography": "ALL",
       "n": 69,
       "breadth": {
-        "bullish": 6,
+        "bullish": 5,
         "bearish": 1,
-        "neutral": 62,
+        "neutral": 63,
         "insufficient": 0
       },
-      "rel_1w": -0.029068,
-      "rel_1m": 0.000503,
-      "rel_3m": 0.070589
+      "rel_1w": -0.01793,
+      "rel_1m": -0.016824,
+      "rel_3m": 0.07695
     },
     {
       "sector": "Industrials",
@@ -384,9 +384,9 @@
         "neutral": 71,
         "insufficient": 0
       },
-      "rel_1w": 0.022523,
-      "rel_1m": 0.010652,
-      "rel_3m": 0.034251
+      "rel_1w": 0.020821,
+      "rel_1m": 0.029276,
+      "rel_3m": 0.026407
     },
     {
       "sector": "Industrials",
@@ -398,9 +398,9 @@
         "neutral": 12,
         "insufficient": 0
       },
-      "rel_1w": 0.021667,
-      "rel_1m": 0.03005,
-      "rel_3m": 0.010366
+      "rel_1w": 0.018182,
+      "rel_1m": 0.038306,
+      "rel_3m": 0.000261
     },
     {
       "sector": "Industrials",
@@ -412,9 +412,9 @@
         "neutral": 7,
         "insufficient": 0
       },
-      "rel_1w": 0.031445,
-      "rel_1m": -0.039217,
-      "rel_3m": -0.052007
+      "rel_1w": 0.024134,
+      "rel_1m": -0.01343,
+      "rel_3m": -0.050395
     },
     {
       "sector": "Industrials",
@@ -426,9 +426,9 @@
         "neutral": 90,
         "insufficient": 0
       },
-      "rel_1w": 0.023072,
-      "rel_1m": 0.011192,
-      "rel_3m": 0.025969
+      "rel_1w": 0.021199,
+      "rel_1m": 0.028842,
+      "rel_3m": 0.018472
     },
     {
       "sector": "Information Technology",
@@ -440,9 +440,9 @@
         "neutral": 60,
         "insufficient": 0
       },
-      "rel_1w": 0.079218,
-      "rel_1m": -0.020061,
-      "rel_3m": -0.055253
+      "rel_1w": 0.055958,
+      "rel_1m": 0.012159,
+      "rel_3m": -0.057896
     },
     {
       "sector": "Information Technology",
@@ -454,9 +454,9 @@
         "neutral": 3,
         "insufficient": 0
       },
-      "rel_1w": 0.041296,
-      "rel_1m": -0.082536,
-      "rel_3m": 0.019915
+      "rel_1w": 0.01941,
+      "rel_1m": -0.070366,
+      "rel_3m": 0.044646
     },
     {
       "sector": "Information Technology",
@@ -468,9 +468,9 @@
         "neutral": 2,
         "insufficient": 0
       },
-      "rel_1w": 0.031847,
-      "rel_1m": -0.100783,
-      "rel_3m": -0.084826
+      "rel_1w": 0.009723,
+      "rel_1m": -0.078216,
+      "rel_3m": -0.09872
     },
     {
       "sector": "Information Technology",
@@ -482,9 +482,9 @@
         "neutral": 65,
         "insufficient": 0
       },
-      "rel_1w": 0.077161,
-      "rel_1m": -0.025669,
-      "rel_3m": -0.054239
+      "rel_1w": 0.053317,
+      "rel_1m": 0.006121,
+      "rel_3m": -0.055933
     },
     {
       "sector": "Materials",
@@ -496,9 +496,9 @@
         "neutral": 24,
         "insufficient": 0
       },
-      "rel_1w": -0.006414,
-      "rel_1m": -0.012402,
-      "rel_3m": -0.021728
+      "rel_1w": -0.011778,
+      "rel_1m": -0.022191,
+      "rel_3m": -0.024941
     },
     {
       "sector": "Materials",
@@ -510,9 +510,9 @@
         "neutral": 2,
         "insufficient": 0
       },
-      "rel_1w": 0.031585,
-      "rel_1m": 0.022794,
-      "rel_3m": -0.011168
+      "rel_1w": 0.00349,
+      "rel_1m": 0.016362,
+      "rel_3m": -0.02044
     },
     {
       "sector": "Materials",
@@ -524,9 +524,9 @@
         "neutral": 3,
         "insufficient": 0
       },
-      "rel_1w": -0.002552,
-      "rel_1m": 0.057806,
-      "rel_3m": 0.037737
+      "rel_1w": 0.003079,
+      "rel_1m": 0.041654,
+      "rel_3m": 0.043584
     },
     {
       "sector": "Materials",
@@ -538,9 +538,9 @@
         "neutral": 29,
         "insufficient": 0
       },
-      "rel_1w": -0.003871,
-      "rel_1m": -0.002518,
-      "rel_3m": -0.014193
+      "rel_1w": -0.00932,
+      "rel_1m": -0.013079,
+      "rel_3m": -0.017051
     },
     {
       "sector": "Real Estate",
@@ -552,9 +552,9 @@
         "neutral": 29,
         "insufficient": 0
       },
-      "rel_1w": -0.030453,
-      "rel_1m": 0.00137,
-      "rel_3m": -0.008677
+      "rel_1w": -0.022312,
+      "rel_1m": -0.016862,
+      "rel_3m": -0.006962
     },
     {
       "sector": "Real Estate",
@@ -566,9 +566,9 @@
         "neutral": 1,
         "insufficient": 0
       },
-      "rel_1w": -0.00957,
-      "rel_1m": -0.010134,
-      "rel_3m": -0.03066
+      "rel_1w": 0.002052,
+      "rel_1m": 0.000737,
+      "rel_3m": -0.030171
     },
     {
       "sector": "Real Estate",
@@ -580,9 +580,9 @@
         "neutral": 1,
         "insufficient": 0
       },
-      "rel_1w": 0.009679,
-      "rel_1m": 0.093956,
-      "rel_3m": -0.08202
+      "rel_1w": 0.010305,
+      "rel_1m": 0.090378,
+      "rel_3m": -0.071223
     },
     {
       "sector": "Real Estate",
@@ -594,9 +594,9 @@
         "neutral": 31,
         "insufficient": 0
       },
-      "rel_1w": -0.028121,
-      "rel_1m": 0.002439,
-      "rel_3m": -0.012627
+      "rel_1w": -0.020757,
+      "rel_1m": -0.01391,
+      "rel_3m": -0.01048
     },
     {
       "sector": "Utilities",
@@ -608,9 +608,9 @@
         "neutral": 30,
         "insufficient": 0
       },
-      "rel_1w": -0.005343,
-      "rel_1m": 0.023801,
-      "rel_3m": 0.044992
+      "rel_1w": 0.006119,
+      "rel_1m": 0.041144,
+      "rel_3m": 0.039872
     },
     {
       "sector": "Utilities",
@@ -622,9 +622,9 @@
         "neutral": 1,
         "insufficient": 0
       },
-      "rel_1w": 0.029835,
-      "rel_1m": 0.088188,
-      "rel_3m": 0.095025
+      "rel_1w": 0.035041,
+      "rel_1m": 0.081948,
+      "rel_3m": 0.08894
     },
     {
       "sector": "Utilities",
@@ -636,9 +636,9 @@
         "neutral": 2,
         "insufficient": 0
       },
-      "rel_1w": 0.029368,
-      "rel_1m": 0.044383,
-      "rel_3m": 0.054034
+      "rel_1w": 0.034816,
+      "rel_1m": 0.060273,
+      "rel_3m": 0.055374
     },
     {
       "sector": "Utilities",
@@ -650,9 +650,9 @@
         "neutral": 33,
         "insufficient": 0
       },
-      "rel_1w": -0.002206,
-      "rel_1m": 0.025519,
-      "rel_3m": 0.046506
+      "rel_1w": 0.008313,
+      "rel_1m": 0.042346,
+      "rel_3m": 0.0418
     }
   ]
 }
