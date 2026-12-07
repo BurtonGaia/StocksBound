@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-04",
-  "generated_at": "2026-12-06T03:24:43Z",
+  "generated_at": "2026-12-07T03:44:46Z",
   "rows": [
     {"symbol":"AC.PA","yahoo_symbol":"AC.PA","name":"Accor","index":"CAC40","geography":"France","sector":"Consumer Discretionary","daily":{"bar_date":"2026-12-04","close":48.95,"sma50":47.673,"pct_b":0.3201,"signal":"NEUTRAL","prev_signal":"NEUTRAL","changed":false},"weekly":{"bar_date":"2026-12-04","close":48.95,"sma50":45.6747,"pct_b":0.799,"signal":"NEUTRAL","prev_signal":"NEUTRAL","changed":false}},
     {"symbol":"ACA.PA","yahoo_symbol":"ACA.PA","name":"Cr\u00e9dit Agricole","index":"CAC40","geography":"France","sector":"Financials","daily":{"bar_date":"2026-12-04","close":15.77,"sma50":15.6908,"pct_b":0.6473,"signal":"NEUTRAL","prev_signal":"NEUTRAL","changed":false},"weekly":{"bar_date":"2026-12-04","close":15.77,"sma50":16.7507,"pct_b":0.292,"signal":"NEUTRAL","prev_signal":"NEUTRAL","changed":false}},
