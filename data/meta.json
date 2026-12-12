@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T11:43:34Z",
+  "generated_at": "2026-12-12T11:56:51Z",
   "as_of": "2026-12-11",
   "run": {
     "symbols_requested": 582,
     "symbols_ok": 582,
     "symbols_failed": 0,
-    "duration_s": 39.0,
+    "duration_s": 38.7,
     "failed": []
   },
   "universe": {
